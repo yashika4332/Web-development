@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Manager</title>
+    <link rel="stylesheet" href="Q1_crud.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Post Manager</h1>
+        <p>Explore and manage posts using Fetch API</p>
+        <div class="method-list">
+            GET <span>•</span> POST <span>•</span>
+            PUT <span>•</span> PATCH <span>•</span> DELETE
+        </div>
+    </header>
+
+    <main>
+
+        // Create Post 
+        <section class="editor">
+
+            <div class="section-title">
+                <h2>Create a Post</h2>
+                <span>NEW POST</span>
+            </div>
+
+            <form id="createForm">
+
+                <div class="fields">
+                    <input
+                        type="text"
+                        id="postTitle"
+                        placeholder="Enter post title"
+                        required
+                    >
+
+                    <input
+                        type="number"
+                        id="authorId"
+                        placeholder="User ID"
+                        value="1"
+                        min="1"
+                        required
+                    >
+                </div>
+
+                <textarea
+                    id="postBody"
+                    placeholder="Write something about your post..."
+                    required
+                ></textarea>
+
+                <div class="form-actions">
+                    <button type="submit" class="create">
+                        + Create Post
+                    </button>
+
+                    <button type="button" id="refreshPosts" class="refresh">
+                        Refresh Posts
+                    </button>
+                </div>
+
+            </form>
+
+            <div id="feedback" class="feedback">
+                Ready to manage your posts.
+            </div>
+
+            <p class="api-note">
+                Powered by JSONPlaceholder. Changes made through
+                POST, PUT, PATCH and DELETE are demonstration responses
+                and are not permanently stored by the API.
+            </p>
+
+        </section>
+
+
+        // Display Posts 
+        <section class="library">
+
+            <div class="library-heading">
+                <div>
+                    <h2>Your Posts</h2>
+                    <p>Manage your published content</p>
+                </div>
+
+                <span id="totalPosts">0 posts</span>
+            </div>
+
+            <div id="postDisplay" class="post-layout">
+                
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="Q1_crud.js"></script>
+
+</body>
+</html>

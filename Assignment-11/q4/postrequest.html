@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Request Practice</title>
+    <link rel="stylesheet" href="postrequest.css">
+</head>
+<body>
+
+    <header>
+        <h1>Post Request Practice</h1>
+        <p>Practice POST, PUT, PATCH and DELETE methods</p>
+    </header>
+
+    <main>
+        <h2>Create a New Post</h2>
+
+        <div class="form">
+            <input type="text" id="title" placeholder="Enter post title">
+
+            <textarea id="content" placeholder="Enter post content"></textarea>
+
+            <input type="number" id="userId" placeholder="Enter user ID" value="1">
+
+            <button onclick="createPost()">Create Post (POST)</button>
+        </div>
+
+        <h2>Update Existing Post</h2>
+
+        <div class="actions">
+            <button onclick="updatePost()">Update Post (PUT)</button>
+
+            <button onclick="patchPost()">Update Title (PATCH)</button>
+
+            <button onclick="deletePost()">Delete Post (DELETE)</button>
+        </div>
+
+        <h2>API Response</h2>
+
+        <p id="status">Waiting for an action...</p>
+
+        <pre id="result">Your response will appear here.</pre>
+    </main>
+
+    <script src="postrequest.js"></script>
+</body>
+</html>
