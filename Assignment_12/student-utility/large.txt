@@ -1,0 +1,5 @@
+Student 101 registered successfully.
+Student 102 registered successfully.
+Student 103 logged into the portal.
+Student 104 enrolled in Computer Science.
+Student 105 updated their profile.
